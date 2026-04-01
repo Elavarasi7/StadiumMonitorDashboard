@@ -1,0 +1,7 @@
+@StadiumMonitorDashboardApi_HostAddress = http://localhost:9092
+
+#HealthCheckMonitor can be create inorder to ensure the readiness and Liveness of the application#
+GET {{StadiumMonitorDashboardApi_HostAddress}}/HealthCheck/
+Accept: application/json
+
+###

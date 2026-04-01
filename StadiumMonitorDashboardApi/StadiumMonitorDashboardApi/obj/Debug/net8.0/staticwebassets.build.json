@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "pWaUZNbRyHgP8T2UdIoNreAOqkylYV1F+YkRLTbpsUI=",
+  "Source": "StadiumMonitorDashboardApi",
+  "BasePath": "_content/StadiumMonitorDashboardApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
